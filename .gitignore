@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp.*
+.DS_Store
+
+# Large local inputs and generated caches are not source-release assets.
+data_public/
+flow_cache/
+qaug_cache/
+flow_cache_pht/
+
+# New experiment outputs; bundled paper results remain tracked.
+runs/
+results/rerun/
+
+# Optional external baseline source/weights.
+ext_baselines/

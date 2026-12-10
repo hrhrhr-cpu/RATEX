@@ -1,0 +1,256 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "python": "3.8.18",
+  "torch": "2.4.1+cu121",
+  "numpy": "1.24.4",
+  "main": {
+    "lung": {
+      "lambda_zero_max_abs_error": 0.0,
+      "deployed_output_finite": true,
+      "lambda": 0.4
+    },
+    "pancreas": {
+      "lambda_zero_max_abs_error": 0.0,
+      "deployed_output_finite": true,
+      "lambda": 1.0
+    },
+    "spleen": {
+      "lambda_zero_max_abs_error": 0.0,
+      "deployed_output_finite": true,
+      "lambda": 1.0
+    },
+    "prostate": {
+      "lambda_zero_max_abs_error": 0.0,
+      "deployed_output_finite": true,
+      "lambda": 0.4
+    },
+    "checkpoints": [
+      {
+        "file": "checkpoints/main/ln2_lung_0.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_lung_1.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_lung_2.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_lung_3.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_lung_4.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln_pancreas_0.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln_pancreas_1.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln_pancreas_2.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln_pancreas_3.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln_pancreas_4.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_spleen_0.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_spleen_1.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_spleen_2.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_spleen_3.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/ln2_spleen_4.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/e43_prostate_mask_0.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/e43_prostate_mask_1.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/e43_prostate_mask_2.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/e43_prostate_mask_3.pt",
+        "params": 476610,
+        "forward_finite": true
+      },
+      {
+        "file": "checkpoints/main/e43_prostate_mask_4.pt",
+        "params": 476610,
+        "forward_finite": true
+      }
+    ]
+  },
+  "controls": {
+    "r17ctl_noalpha_lung_0.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_noalpha_lung_1.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_noalpha_lung_2.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_noalpha_lung_3.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_noalpha_lung_4.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_span_lung_0.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_lung_1.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_lung_2.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_lung_3.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_lung_4.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_pancreas_0.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_pancreas_1.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_pancreas_2.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_pancreas_3.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_span_pancreas_4.pt": {
+      "params": 476898,
+      "state_finite": true
+    },
+    "r17ctl_sr2_lung_0.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr2_lung_1.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr2_lung_2.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr2_lung_3.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr2_lung_4.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr3_lung_0.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr3_lung_1.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr3_lung_2.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr3_lung_3.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr3_lung_4.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr5_lung_0.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr5_lung_1.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr5_lung_2.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr5_lung_3.pt": {
+      "params": 476610,
+      "state_finite": true
+    },
+    "r17ctl_sr5_lung_4.pt": {
+      "params": 476610,
+      "state_finite": true
+    }
+  },
+  "main_parameter_counts": [
+    476610
+  ]
+}

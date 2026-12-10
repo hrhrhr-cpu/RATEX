@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "counts": {
+    "results/main": 53,
+    "results/low_rate": 15,
+    "results/low_rate_baselines": 15,
+    "results/controls": 25,
+    "checkpoints/main": 20,
+    "checkpoints/controls": 30
+  },
+  "result_cells": 27634,
+  "test_cases": {
+    "lung": 55,
+    "pancreas": 273,
+    "spleen": 33,
+    "prostate": 24
+  },
+  "file_count": 220,
+  "total_bytes": 118654816,
+  "errors": []
+}

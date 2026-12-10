@@ -1,0 +1,75 @@
+{
+  "domain": "lung",
+  "fold": 0,
+  "case": "000001",
+  "n": 8,
+  "device": "cpu",
+  "cells": 7,
+  "comparison": {
+    "000001_8_flow": {
+      "absolute_max_metric_difference": 0.0,
+      "differences": {
+        "psnr": 0.0,
+        "ssim": 0.0,
+        "psnr_org": 0.0,
+        "ssim_org": 0.0
+      }
+    },
+    "000001_8_linear": {
+      "absolute_max_metric_difference": 0.0,
+      "differences": {
+        "psnr": 0.0,
+        "ssim": 0.0,
+        "psnr_org": 0.0,
+        "ssim_org": 0.0
+      }
+    },
+    "000001_8_ln2@l0.4": {
+      "absolute_max_metric_difference": 3.3659903351690446e-05,
+      "differences": {
+        "psnr": -1.7331331466863276e-05,
+        "ssim": 3.5988795022978692e-06,
+        "psnr_org": -3.3659903351690446e-05,
+        "ssim_org": -4.0097864549837325e-06
+      }
+    },
+    "000001_8_nearest": {
+      "absolute_max_metric_difference": 0.0,
+      "differences": {
+        "psnr": 0.0,
+        "ssim": 0.0,
+        "psnr_org": 0.0,
+        "ssim_org": 0.0
+      }
+    },
+    "000001_8_pchip": {
+      "absolute_max_metric_difference": 0.0,
+      "differences": {
+        "psnr": 0.0,
+        "ssim": 0.0,
+        "psnr_org": 0.0,
+        "ssim_org": 0.0
+      }
+    },
+    "000001_8_shape": {
+      "absolute_max_metric_difference": 0.0,
+      "differences": {
+        "psnr": 0.0,
+        "ssim": 0.0,
+        "psnr_org": 0.0,
+        "ssim_org": 0.0
+      }
+    },
+    "000001_8_shape_ot": {
+      "absolute_max_metric_difference": 0.0,
+      "differences": {
+        "psnr": 0.0,
+        "ssim": 0.0,
+        "psnr_org": 0.0,
+        "ssim_org": 0.0
+      }
+    }
+  },
+  "max_absolute_metric_difference": 3.3659903351690446e-05,
+  "status": "passed_complete_coverage"
+}

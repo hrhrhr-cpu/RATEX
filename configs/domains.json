@@ -1,0 +1,58 @@
+{
+  "lung": {
+    "msd_task": "Task06_Lung",
+    "dataset_dir": "msd_lung",
+    "modality": "ct",
+    "target": "lesion",
+    "split_file": "splits/lung.txt",
+    "checkpoint_pattern": "checkpoints/main/ln2_lung_{fold}.pt",
+    "model_key": "ln2",
+    "evaluation_method": "ln2@l0.4",
+    "lambda": 0.4,
+    "train_rates": [2, 3, 5],
+    "unseen_rates": [8, 13, 25],
+    "training": {"lambda_org": 0.0, "lambda_ssim_org": 0.0, "lambda_org_rmse": 0.0, "org_weight": "mask"}
+  },
+  "pancreas": {
+    "msd_task": "Task07_Pancreas",
+    "dataset_dir": "msd_pancreas",
+    "modality": "ct",
+    "target": "organ_union_with_tumor",
+    "split_file": "splits/pancreas.txt",
+    "checkpoint_pattern": "checkpoints/main/ln_pancreas_{fold}.pt",
+    "model_key": "ln",
+    "evaluation_method": "ln",
+    "lambda": 1.0,
+    "train_rates": [2, 3, 5],
+    "unseen_rates": [8, 13, 25],
+    "training": {"lambda_org": 1.0, "lambda_ssim_org": 0.3, "lambda_org_rmse": 0.0, "org_weight": "mask"}
+  },
+  "spleen": {
+    "msd_task": "Task09_Spleen",
+    "dataset_dir": "msd_spleen",
+    "modality": "ct",
+    "target": "organ",
+    "split_file": "splits/spleen.txt",
+    "checkpoint_pattern": "checkpoints/main/ln2_spleen_{fold}.pt",
+    "model_key": "ln2",
+    "evaluation_method": "ln2",
+    "lambda": 1.0,
+    "train_rates": [2, 3, 5],
+    "unseen_rates": [8, 13, 25],
+    "training": {"lambda_org": 0.0, "lambda_ssim_org": 0.0, "lambda_org_rmse": 0.0, "org_weight": "mask"}
+  },
+  "prostate": {
+    "msd_task": "Task05_Prostate",
+    "dataset_dir": "msd_prostate",
+    "modality": "mr",
+    "target": "whole_gland_binarized",
+    "split_file": "splits/prostate.txt",
+    "checkpoint_pattern": "checkpoints/main/e43_prostate_mask_{fold}.pt",
+    "model_key": "abl",
+    "evaluation_method": "abl@l0.4",
+    "lambda": 0.4,
+    "train_rates": [2, 3, 5],
+    "unseen_rates": [8],
+    "training": {"lambda_org": 1.0, "lambda_ssim_org": 0.3, "lambda_org_rmse": 1.0, "org_weight": "mask"}
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "test": "missing_data_preflight",
+  "domain": "lung",
+  "fold": 0,
+  "case": "000001",
+  "n": 8,
+  "expected_behavior": "nonzero exit before inference",
+  "observed_behavior": "nonzero exit with Missing NIfTI input",
+  "output_created": false
+}

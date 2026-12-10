@@ -1,0 +1,87 @@
+{
+  "included": false,
+  "reason": "Diagnostic-only weights are excluded from the source archive to keep it lightweight; per-case B3D results and training code are included.",
+  "files": {
+    "b3d_lung_0.pt": {
+      "bytes": 52575330,
+      "sha256": "349077348648308c109a41a7bd496bc689fc5f5d69e6d304f42067a9f1fa35fb"
+    },
+    "b3d_lung_1.pt": {
+      "bytes": 52575330,
+      "sha256": "8011bcb7871b7bf833bc64ce38b859e03a12dcf8179984da6969e2829f82a318"
+    },
+    "b3d_lung_2.pt": {
+      "bytes": 52575330,
+      "sha256": "52975d7c61b66eb5ce634447d485ffd860d29aa3f76d88e227212c641cfb1cf5"
+    },
+    "b3d_lung_3.pt": {
+      "bytes": 52575330,
+      "sha256": "eb2a724c32a17794476c2745d002c1765acc5ac0523ea758f06fd4f842571b87"
+    },
+    "b3d_lung_4.pt": {
+      "bytes": 52575330,
+      "sha256": "c42d684a9d1bcc395b7d75295849f449888e5a795706ed0cb975684b4591023d"
+    },
+    "b3d_pancreas_0.pt": {
+      "bytes": 52575642,
+      "sha256": "977df7567a8d899b2c89562a2e4c0a5546d6b791db360d114fe8f1ad1fcf5013"
+    },
+    "b3d_pancreas_1.pt": {
+      "bytes": 52575642,
+      "sha256": "f0ec65724101cea2ea772648bc85b01b8693c6e1607f7dabe110285eb9c022a0"
+    },
+    "b3d_pancreas_2.pt": {
+      "bytes": 52575642,
+      "sha256": "f065d174adfd2dc07c1d0c0115bc6e405d8c4f29efcce946a26ac58ff5068d6a"
+    },
+    "b3d_pancreas_3.pt": {
+      "bytes": 52575642,
+      "sha256": "ef433ce4403193b562239271e570220688b7c2d9713b54d0fccf667e75f783e3"
+    },
+    "b3d_pancreas_4.pt": {
+      "bytes": 52575642,
+      "sha256": "3d0d8b3e9a0b4550cb242132f4df66998df6bf8ff990e71ee24ef60ac4f81e93"
+    },
+    "b3d_prostate_0.pt": {
+      "bytes": 52575642,
+      "sha256": "036a829d8bcc9c4f7dec554364c4ac226449bef46bcb69a01ababecf10cedf44"
+    },
+    "b3d_prostate_1.pt": {
+      "bytes": 52575642,
+      "sha256": "59a15bcd765eb853fa97b3b5bb18fdb106d7e684c5badce26f49a7bb24e0867e"
+    },
+    "b3d_prostate_2.pt": {
+      "bytes": 52575642,
+      "sha256": "e94f2f7194f3bd1d4fa585e31a44da689f8ec884625cfb189bcaebb95894f1ec"
+    },
+    "b3d_prostate_3.pt": {
+      "bytes": 52575642,
+      "sha256": "6309e3316c6e03c444f8bab772d0eeef8ef1e96676b2f92fb499c800b039b7b9"
+    },
+    "b3d_prostate_4.pt": {
+      "bytes": 52575642,
+      "sha256": "2ad5ca2c5d2b3f938bd976f890a4626bb25d01c6efedcba9e606e9c32f9bc06d"
+    },
+    "e43_b3d_spleen_0.pt": {
+      "bytes": 52575766,
+      "sha256": "2c50fa2eb347b390aa39282edce3183f5a029ce3822f6444a4b1da7c0625f333"
+    },
+    "e43_b3d_spleen_1.pt": {
+      "bytes": 52575766,
+      "sha256": "adf258e38bb34094fea804cf40e56da9dcee4f52c07dff014ab6ba63cb45b8e9"
+    },
+    "e43_b3d_spleen_2.pt": {
+      "bytes": 52575766,
+      "sha256": "df70fef72693e35c32f03d9fe73889ff19c35cb321f7679d4d46943fc5bdee98"
+    },
+    "e43_b3d_spleen_3.pt": {
+      "bytes": 52575766,
+      "sha256": "c409f94384d4efa22d2d61940f9a9beff1bdeb5181c9df19fbf8d8921ea50905"
+    },
+    "e43_b3d_spleen_4.pt": {
+      "bytes": 52575766,
+      "sha256": "518ccb12da8e83defe2a49f12243c4db6ccdbca3a24e78b2fed9d5d71db39f08"
+    }
+  },
+  "total_bytes": 1051511900
+}

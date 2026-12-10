@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "s1_rows": 772,
+  "s2_rows": 1152,
+  "main_comparisons": 72,
+  "control_comparisons": 96,
+  "confirmation_totals": {
+    "lung": {
+      "wins": 46,
+      "ties": 25,
+      "losses": 1
+    },
+    "pancreas": {
+      "wins": 72,
+      "ties": 0,
+      "losses": 0
+    },
+    "spleen": {
+      "wins": 37,
+      "ties": 11,
+      "losses": 0
+    },
+    "prostate": {
+      "wins": 24,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "reference_check": "passed_numeric_and_csv_byte_equality",
+  "outputs": {
+    "S1_ratex_pairwise_results.csv": {
+      "bytes": 132992,
+      "sha256": "2cf3a182ab26925b3e1f149150bc6935bf44675524cae4d08259d7dc4678a640"
+    },
+    "ratex_controls_stats.csv": {
+      "bytes": 686718,
+      "sha256": "38494d8ee8baeda35e311e18070078cf27fa0a5e6c2a96209c39093dd16efe44"
+    },
+    "ratex_controls_stats.json": {
+      "bytes": 1737925,
+      "sha256": "a369c1213f9b62b8160b08ddbe0cc4c2978b691b830b7545c129cc13d0b0fdb4"
+    },
+    "ratex_main_results.json": {
+      "bytes": 1926703,
+      "sha256": "6e252ec47e13f8f82bc7cc040b53bebb7f0ee1ab83becb983394f5d4e98b531f"
+    }
+  }
+}
